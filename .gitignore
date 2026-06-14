@@ -1,0 +1,42 @@
+# ── Locally stored monitor data (never commit) ────────────────────────────────
+# Ignore all data files but keep the directory structure via .gitkeep
+data/*
+data/logs/*
+!data/.gitkeep
+!data/logs/.gitkeep
+
+# ── Node dependencies ─────────────────────────────────────────────────────────
+node_modules/
+monitor/node_modules/
+server/node_modules/
+dashboard/node_modules/
+
+# ── React build output ────────────────────────────────────────────────────────
+dashboard/build/
+
+# ── Logs produced by nohup / start.sh ────────────────────────────────────────
+*.log
+nohup.out
+
+# ── macOS junk ────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# ── Editor / IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Environment files ─────────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── OS temp files ─────────────────────────────────────────────────────────────
+*.pid
+*.seed
+*.pid.lock
